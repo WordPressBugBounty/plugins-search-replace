@@ -8,7 +8,7 @@ Tags: search, replace, find, page, post
 
 Requires at least: 3.5
 
-Tested up to: 6.9
+Tested up to: 7.1
 
 Requires PHP: 5.6
 
