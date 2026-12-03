@@ -8,11 +8,11 @@ Tags: search, replace, find, page, post
 
 Requires at least: 3.5
 
-Tested up to: 7.1
+Tested up to: 7.2
 
 Requires PHP: 5.6
 
-Stable tag: 1.36
+Stable tag: 1.37
 
 License: GPLv2 or later
 

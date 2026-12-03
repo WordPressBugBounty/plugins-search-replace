@@ -8,7 +8,7 @@ Plugin URI: http://www.info-d-74.com
 
 Description: Search and replace into any pages and posts
 
-Version: 1.36
+Version: 1.37
 
 Author: InfoD74
 

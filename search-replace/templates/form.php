@@ -1,16 +1,20 @@
 <?php if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly ?>
 
-<div id="backup_warning"><?php esc_html_e('Be sure to backup your database before use this plugin!', 'search-replace'); ?></div>
+<div id="backup_warning"><a href="<?php echo esc_url(admin_url('export.php')) ?>" target="_blank"><?php esc_html_e('Be sure to backup your database before use this plugin!', 'search-replace'); ?></a></div>
 
 <form action="" method="post" id="search-and-replace-free">
 
 	<?php wp_nonce_field( 'search_replace' ) ?>
 
-	<label for="s"><?php esc_html_e('Search:', 'search-replace'); ?></label><input type="text" name="s" id="s" /><br />
+	<p>
+		<label for="s"><?php esc_html_e('Search:', 'search-replace'); ?></label><input type="text" name="s" id="s" />
+	</p>
 
-	<label for="r"><?php esc_html_e('Replace by:', 'search-replace'); ?></label><input type="text" name="r" id="r" /> <?php esc_html_e('(replace both title and content)', 'search-replace'); ?><br />
+	<p>
+		<label for="r"><?php esc_html_e('Replace by:', 'search-replace'); ?></label><input type="text" name="r" id="r" /> <?php esc_html_e('(replace both title and content)', 'search-replace'); ?>
+	</p>
 
-	<div>
+	<p>
 
 		<label for="in"><?php esc_html_e('In:', 'search-replace'); ?></label>
 
@@ -18,7 +22,7 @@
 
 		<input type="checkbox" value="page" name="page" /> <?php esc_html_e('Pages', 'search-replace'); ?>
 
-	</div>
+	</p>
 
 	<input type="submit" class="button button-primary" value="<?php esc_html_e('Go!', 'search-replace'); ?>" />
 
